@@ -43,7 +43,7 @@ repos:
         additional_dependencies: ["@cspell/dict-en-ca"]
   - repo: https://github.com/psf/black
     # Black version.
-    rev: 26.5.1
+    rev: 26.12.0
     hooks:
       # Run the formatter.
       - id: black
